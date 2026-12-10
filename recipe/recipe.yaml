@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.1"
+  version: "3.0.2"
 
 package:
   name: starlette-compress
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/starlette-compress/starlette_compress-${{ version }}.tar.gz
-  sha256: 8f4f7862b4a4392b99c414835f1dd68dccab7557b9fa68639dee18c7154582ae
+  sha256: 0925610e71f48c8f77a3f8417df2bcc682a366153f223aa7cbeea655966e09c2
 
 build:
   noarch: python
